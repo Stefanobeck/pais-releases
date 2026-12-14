@@ -1,8 +1,8 @@
 {
-  "version": "1.2.12",
+  "version": "1.2.13",
   "runtime": "6",
   "platform": "win",
-  "notes": "Python 3.13; la finestra di PAIS e i PDF non fanno più connessioni di fondo; export docx e pptx migliorati (formule, tabelle, link); libreria dei prompt e modelli pronti riscritti; testi dell'interfaccia tutti in italiano; strumenti UTILITY più facili da trovare.",
-  "url": "https://github.com/Stefanobeck/pais-releases/releases/download/v1.2.12/PAIS_Setup_1.2.12.exe",
-  "sha256": "153a381d8046b9055b17568a65c5658df362b84cab84c54dac88f09df979cb70"
+  "notes": "Aggiornamento più pulito: non richiede la cartella dei progetti, non mostra la finestra dei programmi aperti, conserva le preferenze e trova sempre i modelli già scaricati. Include le novità della 1.2.12.",
+  "url": "https://github.com/Stefanobeck/pais-releases/releases/download/v1.2.13/PAIS_Setup_1.2.13.exe",
+  "sha256": "263e443eacf10998b1b6fc0563f38cc3beee955ce76930b109980aeb7e678d2e"
 }
